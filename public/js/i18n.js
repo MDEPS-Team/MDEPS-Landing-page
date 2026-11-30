@@ -95,7 +95,10 @@
       about: {
         heading: 'Built by engineers who understand projects',
         text: 'Vantage PMO started with software engineers who saw the same problem everywhere: projects failed not from lack of skills, but from lack of clarity. We built Vantage PMO to fix that.',
-        cta: 'Meet the team', imgAlt: 'The Vantage PMO team working together'
+        cta: 'Meet the team', imgAlt: 'The Vantage PMO team working together',
+        filmHeading: 'About the product',
+        filmText: 'One minute to see how Vantage PMO brings your whole portfolio into focus.',
+        filmAria: 'Vantage PMO product video', filmFallback: 'Download the product video'
       },
       onboarding: {
         heading: 'Getting started takes minutes, not months',
@@ -244,7 +247,10 @@
       about: {
         heading: 'Creado por ingenieros que entienden los proyectos',
         text: 'Vantage PMO nació de ingenieros de software que veían el mismo problema en todas partes: los proyectos no fallaban por falta de talento, sino por falta de claridad. Creamos Vantage PMO para resolverlo.',
-        cta: 'Conoce al equipo', imgAlt: 'El equipo de Vantage PMO trabajando juntos'
+        cta: 'Conoce al equipo', imgAlt: 'El equipo de Vantage PMO trabajando juntos',
+        filmHeading: 'Conoce el producto',
+        filmText: 'Un minuto para ver cómo Vantage PMO pone en foco todo tu portafolio.',
+        filmAria: 'Video del producto Vantage PMO', filmFallback: 'Descargar el video del producto'
       },
       onboarding: {
         heading: 'Empezar toma minutos, no meses',

@@ -38,7 +38,7 @@ npx serve .            # o cualquier servidor estático
 | Plataforma | `#platform` | 7 módulos en carrusel 3D; cada tarjeta gira para mostrar cómo funciona |
 | Resultados | `#results` | El orrery se ordena con el scroll: control → alineación → comunicación → datos |
 | Asistente IA | `#assistant` | Recorrido de 5 preguntas (pausable) con tablero, reporte y pronóstico a escala |
-| Nosotros | `#about` | Historia |
+| Nosotros | `#about` | Video «About the product» (MP4 local) + historia |
 | Onboarding | `#onboarding` | 3 pasos con línea que se dibuja al entrar |
 | Testimonios | `#testimonials` | Citas |
 | Precios | `#pricing` | Básico / Business / Enterprise |
