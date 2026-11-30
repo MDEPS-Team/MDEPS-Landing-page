@@ -683,6 +683,12 @@ html { scrollbar-color: rgba(95, 176, 234, 0.45) transparent; scrollbar-width: t
 
 /* --------------------------------------------------------------- ABOUT */
 .about { padding-block: var(--section); }
+.about__film { margin-bottom: var(--section); }
+.about__video {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: var(--radius-l); background: var(--night);
+  border: 1px solid var(--line); box-shadow: 0 24px 60px -30px rgba(3, 26, 48, 0.45);
+}
 .about__grid { display: grid; gap: 2.5rem; align-items: center; }
 @media (min-width: 900px) { .about__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 5rem; } }
 .about__img { width: 100%; aspect-ratio: 4 / 4.3; object-fit: cover; border-radius: var(--radius-l); }
